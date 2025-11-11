@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Lucas Mendonça!
 
-I'm a **Backend Developer** with around **one year of professional experience** in the tech industry.  
+I'm a **Backend Developer** with around **three years of professional experience** in the tech industry.  
 I have solid skills in **Python, Django, REST APIs, and SQL**, and I enjoy building scalable, clean, and well-structured solutions.  
 
 I'm currently pursuing a **Bachelor’s degree in Software Development at BYU–Idaho**, where I completed my first certificate focused on **programming, website design, and dynamic page development**.  
