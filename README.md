@@ -42,9 +42,8 @@ In my free time, I enjoy learning new programming languages, contributing to exc
 
 ## 🌎 Connect with Me
 
-- 💼 [LinkedIn](https://linkedin.com/in/your-link)  
-- 🖥️ [Portfolio](https://your-portfolio.com)  
-- ✉️ lucas.mendonca@email.com *(replace with your real one if you’d like)*  
+- 💼 [LinkedIn](https://www.linkedin.com/in/lmsdevop/)  
+- ✉️ lms.devop@gmail.com *(replace with your real one if you’d like)*  
 
 ---
 
